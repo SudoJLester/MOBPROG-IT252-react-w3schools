@@ -1,8 +1,8 @@
 import { createRoot } from 'react-dom/client'
 
-function Car({color, brand, ...rest}) {
+function Car({year, color, brand, model, ...rest}) {
   return (
-    <h2>My {color} {brand} {model} is not for sale!</h2>
+    <h2>My {year} {color} {brand} {model} is not for sale!</h2>
   );
 }
 

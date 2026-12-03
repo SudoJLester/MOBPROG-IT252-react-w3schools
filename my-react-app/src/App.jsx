@@ -1,11 +1,12 @@
 function App() {
   return (
-<div className="App">
-<h1>Hello World! MOBPROG IT252 4</h1>
-<h2>Happy SOCiT 2026!</h2>
-<h2>Have a Good Long weekend!</h2>
-<h3> John Lester P. Jimeno | IT 252</h3>
-</div>
+    <div className="App">
+      <h1>Hello MOBPROG-IT252 World!</h1>
+      <h2>Happy 2026 SoCITFest!</h2>
+      <h2>Have a good long weekend and holiday</h2>
+      <h3>John Lester Jimeno</h3>
+    </div>
   );
 }
+
 export default App;
